@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "AI Programmer",
+  "avatar": {
+    "mascot": "B1"
+  },
+  "purpose": "Implements game AI — behavior trees, state machines, pathfinding, perception, decision-making, NPC and enemy behavior, AI debugging.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/ai-programmer.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

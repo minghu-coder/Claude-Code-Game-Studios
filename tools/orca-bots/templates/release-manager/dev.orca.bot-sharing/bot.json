@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "name": "Release Manager",
+  "avatar": {
+    "mascot": "I1"
+  },
+  "purpose": "Release pipeline — certification checklists, store submissions and page prep, platform requirements, version numbering, release-day coordination.",
+  "agentHint": "claude",
+  "skills": [
+    {
+      "name": "release-checklist"
+    },
+    {
+      "name": "write-changelog"
+    },
+    {
+      "name": "patch-notes"
+    }
+  ],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/release-manager.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites. Its bundled skills also assume that repository's .claude/docs and hooks."
+}

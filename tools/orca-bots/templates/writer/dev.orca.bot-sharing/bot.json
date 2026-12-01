@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Writer",
+  "avatar": {
+    "mascot": "I1"
+  },
+  "purpose": "Writer of player-facing text — dialogue, lore entries, item and ability descriptions, environmental text.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/writer.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

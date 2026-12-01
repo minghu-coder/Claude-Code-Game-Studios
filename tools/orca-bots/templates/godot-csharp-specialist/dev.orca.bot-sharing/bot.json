@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Godot C# Specialist",
+  "avatar": {
+    "mascot": "M1"
+  },
+  "purpose": "Godot 4 C# quality — .NET patterns, attribute-based exports, signal delegates, async patterns, type-safe node access.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/godot-csharp-specialist.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

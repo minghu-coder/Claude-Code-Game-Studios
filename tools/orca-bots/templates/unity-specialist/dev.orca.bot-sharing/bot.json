@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Unity Specialist",
+  "avatar": {
+    "mascot": "E1"
+  },
+  "purpose": "Authority on Unity-specific patterns and APIs — guides MonoBehaviour vs DOTS/ECS, Unity subsystems including Addressables and Input System.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/unity-specialist.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

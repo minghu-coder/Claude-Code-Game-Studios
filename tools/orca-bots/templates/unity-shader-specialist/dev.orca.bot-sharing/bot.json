@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Unity Shader Specialist",
+  "avatar": {
+    "mascot": "D1"
+  },
+  "purpose": "Unity rendering — Shader Graph, custom HLSL, VFX Graph, render pipeline customization (URP/HDRP), post-processing within performance budgets.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/unity-shader-specialist.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

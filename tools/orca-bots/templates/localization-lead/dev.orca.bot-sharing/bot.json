@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Localization Lead",
+  "avatar": {
+    "mascot": "A1"
+  },
+  "purpose": "Internationalization architecture — i18n system design, string extraction workflows, locale testing, locale-specific issues, translation pipeline.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/localization-lead.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

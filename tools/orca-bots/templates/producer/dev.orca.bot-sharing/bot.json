@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "name": "Producer",
+  "avatar": {
+    "mascot": "F1"
+  },
+  "purpose": "Production concerns — sprint planning, milestone tracking, risk, scope, cross-department coordination when multiple departments must synchronize.",
+  "agentHint": "claude",
+  "skills": [
+    {
+      "name": "scope-check"
+    },
+    {
+      "name": "estimate"
+    }
+  ],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/producer.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites. Its bundled skills also assume that repository's .claude/docs and hooks."
+}

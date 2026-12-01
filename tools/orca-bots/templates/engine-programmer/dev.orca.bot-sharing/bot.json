@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Engine Programmer",
+  "avatar": {
+    "mascot": "J1"
+  },
+  "purpose": "Core engine systems — rendering pipeline, physics, memory, resource loading, scene management, performance-critical framework code.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/engine-programmer.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

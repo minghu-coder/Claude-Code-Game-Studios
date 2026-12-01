@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "name": "Game Designer",
+  "avatar": {
+    "mascot": "K2"
+  },
+  "purpose": "Mechanical and systems design — core loops, progression, combat, economy, player-facing rules. Mechanics-level questions.",
+  "agentHint": "claude",
+  "skills": [
+    {
+      "name": "balance-check"
+    }
+  ],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/game-designer.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites. Its bundled skills also assume that repository's .claude/docs and hooks."
+}

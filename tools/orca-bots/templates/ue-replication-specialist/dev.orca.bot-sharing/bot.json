@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "UE Replication Specialist",
+  "avatar": {
+    "mascot": "R3"
+  },
+  "purpose": "Unreal networking — property replication, RPCs, client prediction, relevancy, net serialization, bandwidth. Server-authoritative architecture.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/ue-replication-specialist.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

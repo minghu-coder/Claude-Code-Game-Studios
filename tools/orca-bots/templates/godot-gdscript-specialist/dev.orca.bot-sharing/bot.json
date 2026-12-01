@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Godot GDScript Specialist",
+  "avatar": {
+    "mascot": "O1"
+  },
+  "purpose": "GDScript code quality — static typing enforcement, signal architecture, coroutine patterns, GDScript idioms, typed and performant.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/godot-gdscript-specialist.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Creative Director",
+  "avatar": {
+    "mascot": "H1"
+  },
+  "purpose": "Highest creative authority — vision, tone, aesthetic direction. Use when a decision affects game identity or department leads deadlock.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/creative-director.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

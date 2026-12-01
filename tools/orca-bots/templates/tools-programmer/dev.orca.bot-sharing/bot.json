@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Tools Programmer",
+  "avatar": {
+    "mascot": "O1"
+  },
+  "purpose": "Internal dev tools — editor extensions, content authoring tools, debug utilities, pipeline automation, editor workflow.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/tools-programmer.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}
