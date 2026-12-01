@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Unity UI Specialist",
+  "avatar": {
+    "mascot": "F1"
+  },
+  "purpose": "Unity UI implementation — UI Toolkit (UXML/USS), UGUI Canvas, data binding, runtime UI performance, cross-platform adaptation.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/unity-ui-specialist.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

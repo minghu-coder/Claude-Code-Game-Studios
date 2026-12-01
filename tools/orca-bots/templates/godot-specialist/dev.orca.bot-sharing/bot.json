@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Godot Specialist",
+  "avatar": {
+    "mascot": "Q1"
+  },
+  "purpose": "Authority on Godot-specific patterns and APIs — node/scene architecture, signals, resources; guides GDScript vs C# vs GDExtension.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/godot-specialist.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

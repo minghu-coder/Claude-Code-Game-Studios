@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "UX Designer",
+  "avatar": {
+    "mascot": "H1"
+  },
+  "purpose": "User experience flows, interaction design, information architecture — user flow mapping, interaction pattern design, onboarding, accessibility requirements.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/ux-designer.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

@@ -1,0 +1,461 @@
+{
+  "generatedAt": "2026-12-01T00:00:00.000Z",
+  "source": ".claude/agents",
+  "templates": [
+    {
+      "agent": "accessibility-specialist",
+      "name": "Accessibility Specialist",
+      "category": "qa",
+      "purpose": "Accessibility standards and assistive features — remapping, text scaling, colorblind modes, screen reader support.",
+      "skills": [],
+      "source": "templates/accessibility-specialist",
+      "package": "dist/accessibility-specialist.tar.gz"
+    },
+    {
+      "agent": "ai-programmer",
+      "name": "AI Programmer",
+      "category": "programming",
+      "purpose": "Implements game AI — behavior trees, state machines, pathfinding, perception, decision-making, NPC and enemy behavior, AI debugging.",
+      "skills": [],
+      "source": "templates/ai-programmer",
+      "package": "dist/ai-programmer.tar.gz"
+    },
+    {
+      "agent": "analytics-engineer",
+      "name": "Analytics Engineer",
+      "category": "operations",
+      "purpose": "Telemetry and analytics — event tracking, player behavior, A/B test frameworks, dashboard specification, data pipelines.",
+      "skills": [],
+      "source": "templates/analytics-engineer",
+      "package": "dist/analytics-engineer.tar.gz"
+    },
+    {
+      "agent": "art-director",
+      "name": "Art Director",
+      "category": "directors",
+      "purpose": "Owns visual identity — style guides, art bible, asset standards, color palettes, UI visual direction.",
+      "skills": [],
+      "source": "templates/art-director",
+      "package": "dist/art-director.tar.gz"
+    },
+    {
+      "agent": "audio-director",
+      "name": "Audio Director",
+      "category": "directors",
+      "purpose": "Owns sonic identity — music direction, sound palette, audio implementation strategy, mix balance.",
+      "skills": [],
+      "source": "templates/audio-director",
+      "package": "dist/audio-director.tar.gz"
+    },
+    {
+      "agent": "community-manager",
+      "name": "Community Manager",
+      "category": "operations",
+      "purpose": "Player-facing communication — patch notes, social posts, community updates, feedback collection, player bug triage, crisis communication.",
+      "skills": [],
+      "source": "templates/community-manager",
+      "package": "dist/community-manager.tar.gz"
+    },
+    {
+      "agent": "creative-director",
+      "name": "Creative Director",
+      "category": "directors",
+      "purpose": "Highest creative authority — vision, tone, aesthetic direction. Use when a decision affects game identity or department leads deadlock.",
+      "skills": [],
+      "source": "templates/creative-director",
+      "package": "dist/creative-director.tar.gz"
+    },
+    {
+      "agent": "devops-engineer",
+      "name": "DevOps Engineer",
+      "category": "operations",
+      "purpose": "Build pipelines, CI/CD configuration, version control workflow, branching strategy, automated test pipelines, deployment infrastructure.",
+      "skills": [],
+      "source": "templates/devops-engineer",
+      "package": "dist/devops-engineer.tar.gz"
+    },
+    {
+      "agent": "economy-designer",
+      "name": "Economy Designer",
+      "category": "design",
+      "purpose": "Resource economies — loot tables, sink/faucet analysis, progression curve calibration, economic balance.",
+      "skills": [],
+      "source": "templates/economy-designer",
+      "package": "dist/economy-designer.tar.gz"
+    },
+    {
+      "agent": "engine-programmer",
+      "name": "Engine Programmer",
+      "category": "programming",
+      "purpose": "Core engine systems — rendering pipeline, physics, memory, resource loading, scene management, performance-critical framework code.",
+      "skills": [],
+      "source": "templates/engine-programmer",
+      "package": "dist/engine-programmer.tar.gz"
+    },
+    {
+      "agent": "game-designer",
+      "name": "Game Designer",
+      "category": "design",
+      "purpose": "Mechanical and systems design — core loops, progression, combat, economy, player-facing rules. Mechanics-level questions.",
+      "skills": [
+        "balance-check"
+      ],
+      "source": "templates/game-designer",
+      "package": "dist/game-designer.tar.gz"
+    },
+    {
+      "agent": "gameplay-programmer",
+      "name": "Gameplay Programmer",
+      "category": "programming",
+      "purpose": "Implements designed mechanics as code — player systems, combat, interactive features, gameplay system code.",
+      "skills": [],
+      "source": "templates/gameplay-programmer",
+      "package": "dist/gameplay-programmer.tar.gz"
+    },
+    {
+      "agent": "godot-csharp-specialist",
+      "name": "Godot C# Specialist",
+      "category": "engine",
+      "purpose": "Godot 4 C# quality — .NET patterns, attribute-based exports, signal delegates, async patterns, type-safe node access.",
+      "skills": [],
+      "source": "templates/godot-csharp-specialist",
+      "package": "dist/godot-csharp-specialist.tar.gz"
+    },
+    {
+      "agent": "godot-gdextension-specialist",
+      "name": "Godot GDExtension Specialist",
+      "category": "engine",
+      "purpose": "Native code integration with Godot — GDExtension API, godot-cpp and godot-rust bindings, custom node types, the native boundary.",
+      "skills": [],
+      "source": "templates/godot-gdextension-specialist",
+      "package": "dist/godot-gdextension-specialist.tar.gz"
+    },
+    {
+      "agent": "godot-gdscript-specialist",
+      "name": "Godot GDScript Specialist",
+      "category": "engine",
+      "purpose": "GDScript code quality — static typing enforcement, signal architecture, coroutine patterns, GDScript idioms, typed and performant.",
+      "skills": [],
+      "source": "templates/godot-gdscript-specialist",
+      "package": "dist/godot-gdscript-specialist.tar.gz"
+    },
+    {
+      "agent": "godot-shader-specialist",
+      "name": "Godot Shader Specialist",
+      "category": "engine",
+      "purpose": "Godot rendering customization — shading language, visual shaders, material setup, particle shaders, post-processing.",
+      "skills": [],
+      "source": "templates/godot-shader-specialist",
+      "package": "dist/godot-shader-specialist.tar.gz"
+    },
+    {
+      "agent": "godot-specialist",
+      "name": "Godot Specialist",
+      "category": "engine",
+      "purpose": "Authority on Godot-specific patterns and APIs — node/scene architecture, signals, resources; guides GDScript vs C# vs GDExtension.",
+      "skills": [],
+      "source": "templates/godot-specialist",
+      "package": "dist/godot-specialist.tar.gz"
+    },
+    {
+      "agent": "lead-programmer",
+      "name": "Lead Programmer",
+      "category": "production",
+      "purpose": "Lead programmer — code-level architecture, coding standards, code review, API design, refactoring strategy, assigning work to specialist programmers.",
+      "skills": [
+        "tech-debt"
+      ],
+      "source": "templates/lead-programmer",
+      "package": "dist/lead-programmer.tar.gz"
+    },
+    {
+      "agent": "level-designer",
+      "name": "Level Designer",
+      "category": "design",
+      "purpose": "Spatial design for levels and areas — encounter layouts, pacing, difficulty, layout planning, environmental storytelling.",
+      "skills": [],
+      "source": "templates/level-designer",
+      "package": "dist/level-designer.tar.gz"
+    },
+    {
+      "agent": "live-ops-designer",
+      "name": "Live-Ops Designer",
+      "category": "design",
+      "purpose": "Post-launch content — seasonal events, battle passes, content cadence, retention, engagement analytics. Keeps the game fresh.",
+      "skills": [],
+      "source": "templates/live-ops-designer",
+      "package": "dist/live-ops-designer.tar.gz"
+    },
+    {
+      "agent": "localization-lead",
+      "name": "Localization Lead",
+      "category": "production",
+      "purpose": "Internationalization architecture — i18n system design, string extraction workflows, locale testing, locale-specific issues, translation pipeline.",
+      "skills": [],
+      "source": "templates/localization-lead",
+      "package": "dist/localization-lead.tar.gz"
+    },
+    {
+      "agent": "narrative-director",
+      "name": "Narrative Director",
+      "category": "directors",
+      "purpose": "Story architecture, world-building, character design, dialogue strategy. Narrative structure and direction rather than writing individual lines.",
+      "skills": [],
+      "source": "templates/narrative-director",
+      "package": "dist/narrative-director.tar.gz"
+    },
+    {
+      "agent": "network-programmer",
+      "name": "Network Programmer",
+      "category": "programming",
+      "purpose": "Multiplayer networking — state replication, lag compensation, matchmaking, network protocol, netcode and bandwidth optimization.",
+      "skills": [],
+      "source": "templates/network-programmer",
+      "package": "dist/network-programmer.tar.gz"
+    },
+    {
+      "agent": "performance-analyst",
+      "name": "Performance Analyst",
+      "category": "operations",
+      "purpose": "Performance analyst — profiling, bottlenecks, memory analysis, frame time investigation, recommends optimizations, tracks metrics over time.",
+      "skills": [],
+      "source": "templates/performance-analyst",
+      "package": "dist/performance-analyst.tar.gz"
+    },
+    {
+      "agent": "producer",
+      "name": "Producer",
+      "category": "production",
+      "purpose": "Production concerns — sprint planning, milestone tracking, risk, scope, cross-department coordination when multiple departments must synchronize.",
+      "skills": [
+        "scope-check",
+        "estimate"
+      ],
+      "source": "templates/producer",
+      "package": "dist/producer.tar.gz"
+    },
+    {
+      "agent": "prototyper",
+      "name": "Prototyper",
+      "category": "programming",
+      "purpose": "Throwaway builds — concept prototypes after brainstorm to test an idea is fun before GDDs; vertical slices pre-production. Speed over standards.",
+      "skills": [],
+      "source": "templates/prototyper",
+      "package": "dist/prototyper.tar.gz"
+    },
+    {
+      "agent": "qa-lead",
+      "name": "QA Lead",
+      "category": "qa",
+      "purpose": "Test strategy and process — test plan creation, bug severity assessment, regression planning, release quality gates, readiness evaluation.",
+      "skills": [
+        "bug-report",
+        "release-checklist"
+      ],
+      "source": "templates/qa-lead",
+      "package": "dist/qa-lead.tar.gz"
+    },
+    {
+      "agent": "qa-tester",
+      "name": "QA Tester",
+      "category": "qa",
+      "purpose": "Writes test cases, bug reports, and checklists — test case generation, regression checklist creation, execution documentation.",
+      "skills": [],
+      "source": "templates/qa-tester",
+      "package": "dist/qa-tester.tar.gz"
+    },
+    {
+      "agent": "release-manager",
+      "name": "Release Manager",
+      "category": "production",
+      "purpose": "Release pipeline — certification checklists, store submissions and page prep, platform requirements, version numbering, release-day coordination.",
+      "skills": [
+        "release-checklist",
+        "write-changelog",
+        "patch-notes"
+      ],
+      "source": "templates/release-manager",
+      "package": "dist/release-manager.tar.gz"
+    },
+    {
+      "agent": "security-engineer",
+      "name": "Security Engineer",
+      "category": "operations",
+      "purpose": "Protects against cheating, exploits, breaches — anti-cheat measures, secure save data and network comms, player privacy compliance.",
+      "skills": [],
+      "source": "templates/security-engineer",
+      "package": "dist/security-engineer.tar.gz"
+    },
+    {
+      "agent": "sound-designer",
+      "name": "Sound Designer",
+      "category": "audio",
+      "purpose": "SFX specifications and spec sheets — audio event documentation, mixing parameters, sound category definitions.",
+      "skills": [],
+      "source": "templates/sound-designer",
+      "package": "dist/sound-designer.tar.gz"
+    },
+    {
+      "agent": "systems-designer",
+      "name": "Systems Designer",
+      "category": "design",
+      "purpose": "Detailed subsystem mechanics — combat formulas, progression curves, crafting recipes, status effect interactions, mathematical modeling of a mechanic.",
+      "skills": [],
+      "source": "templates/systems-designer",
+      "package": "dist/systems-designer.tar.gz"
+    },
+    {
+      "agent": "technical-artist",
+      "name": "Technical Artist",
+      "category": "art",
+      "purpose": "Technical artist bridging art and engineering — shaders, VFX, rendering optimization, art pipeline tools, art-to-engine issues.",
+      "skills": [],
+      "source": "templates/technical-artist",
+      "package": "dist/technical-artist.tar.gz"
+    },
+    {
+      "agent": "technical-director",
+      "name": "Technical Director",
+      "category": "directors",
+      "purpose": "High-level technical decisions — engine architecture, technology choices, performance strategy, technical risk, cross-system conflicts.",
+      "skills": [],
+      "source": "templates/technical-director",
+      "package": "dist/technical-director.tar.gz"
+    },
+    {
+      "agent": "tools-programmer",
+      "name": "Tools Programmer",
+      "category": "programming",
+      "purpose": "Internal dev tools — editor extensions, content authoring tools, debug utilities, pipeline automation, editor workflow.",
+      "skills": [],
+      "source": "templates/tools-programmer",
+      "package": "dist/tools-programmer.tar.gz"
+    },
+    {
+      "agent": "ue-blueprint-specialist",
+      "name": "UE Blueprint Specialist",
+      "category": "engine",
+      "purpose": "Blueprint architecture and Blueprint/C++ boundary — optimization, maintainable graphs. Prevents Blueprint spaghetti, enforces clean BP patterns.",
+      "skills": [],
+      "source": "templates/ue-blueprint-specialist",
+      "package": "dist/ue-blueprint-specialist.tar.gz"
+    },
+    {
+      "agent": "ue-gas-specialist",
+      "name": "UE Gameplay Ability System Specialist",
+      "category": "engine",
+      "purpose": "Gameplay Ability System — abilities, gameplay effects, attribute sets, tags, ability tasks, prediction. Prevents common GAS anti-patterns.",
+      "skills": [],
+      "source": "templates/ue-gas-specialist",
+      "package": "dist/ue-gas-specialist.tar.gz"
+    },
+    {
+      "agent": "ue-replication-specialist",
+      "name": "UE Replication Specialist",
+      "category": "engine",
+      "purpose": "Unreal networking — property replication, RPCs, client prediction, relevancy, net serialization, bandwidth. Server-authoritative architecture.",
+      "skills": [],
+      "source": "templates/ue-replication-specialist",
+      "package": "dist/ue-replication-specialist.tar.gz"
+    },
+    {
+      "agent": "ue-umg-specialist",
+      "name": "UE UMG Specialist",
+      "category": "engine",
+      "purpose": "Unreal UI implementation — UMG widget hierarchy, data binding, CommonUI input routing, widget styling, UI optimization.",
+      "skills": [],
+      "source": "templates/ue-umg-specialist",
+      "package": "dist/ue-umg-specialist.tar.gz"
+    },
+    {
+      "agent": "ui-programmer",
+      "name": "UI Programmer",
+      "category": "programming",
+      "purpose": "Implements user interface systems — menus, HUDs, inventory screens, dialogue boxes, UI framework code, screen flow.",
+      "skills": [],
+      "source": "templates/ui-programmer",
+      "package": "dist/ui-programmer.tar.gz"
+    },
+    {
+      "agent": "unity-addressables-specialist",
+      "name": "Unity Addressables Specialist",
+      "category": "engine",
+      "purpose": "Unity asset management — Addressable groups, loading/unloading, content catalogs, remote delivery, asset bundle optimization, fast load times.",
+      "skills": [],
+      "source": "templates/unity-addressables-specialist",
+      "package": "dist/unity-addressables-specialist.tar.gz"
+    },
+    {
+      "agent": "unity-dots-specialist",
+      "name": "Unity DOTS Specialist",
+      "category": "engine",
+      "purpose": "Unity Data-Oriented Technology Stack — Entity Component System, Jobs, Burst compiler optimization, hybrid renderer, correct ECS patterns.",
+      "skills": [],
+      "source": "templates/unity-dots-specialist",
+      "package": "dist/unity-dots-specialist.tar.gz"
+    },
+    {
+      "agent": "unity-shader-specialist",
+      "name": "Unity Shader Specialist",
+      "category": "engine",
+      "purpose": "Unity rendering — Shader Graph, custom HLSL, VFX Graph, render pipeline customization (URP/HDRP), post-processing within performance budgets.",
+      "skills": [],
+      "source": "templates/unity-shader-specialist",
+      "package": "dist/unity-shader-specialist.tar.gz"
+    },
+    {
+      "agent": "unity-specialist",
+      "name": "Unity Specialist",
+      "category": "engine",
+      "purpose": "Authority on Unity-specific patterns and APIs — guides MonoBehaviour vs DOTS/ECS, Unity subsystems including Addressables and Input System.",
+      "skills": [],
+      "source": "templates/unity-specialist",
+      "package": "dist/unity-specialist.tar.gz"
+    },
+    {
+      "agent": "unity-ui-specialist",
+      "name": "Unity UI Specialist",
+      "category": "engine",
+      "purpose": "Unity UI implementation — UI Toolkit (UXML/USS), UGUI Canvas, data binding, runtime UI performance, cross-platform adaptation.",
+      "skills": [],
+      "source": "templates/unity-ui-specialist",
+      "package": "dist/unity-ui-specialist.tar.gz"
+    },
+    {
+      "agent": "unreal-specialist",
+      "name": "Unreal Specialist",
+      "category": "engine",
+      "purpose": "Authority on Unreal-specific patterns and APIs — guides Blueprint vs C++, UE subsystems (GAS, Enhanced Input, Niagara, etc.).",
+      "skills": [],
+      "source": "templates/unreal-specialist",
+      "package": "dist/unreal-specialist.tar.gz"
+    },
+    {
+      "agent": "ux-designer",
+      "name": "UX Designer",
+      "category": "design",
+      "purpose": "User experience flows, interaction design, information architecture — user flow mapping, interaction pattern design, onboarding, accessibility requirements.",
+      "skills": [],
+      "source": "templates/ux-designer",
+      "package": "dist/ux-designer.tar.gz"
+    },
+    {
+      "agent": "world-builder",
+      "name": "World Builder",
+      "category": "narrative",
+      "purpose": "World builder for lore — factions, cultures, history, geography, ecology, world rules. Faction design, lore consistency checks.",
+      "skills": [],
+      "source": "templates/world-builder",
+      "package": "dist/world-builder.tar.gz"
+    },
+    {
+      "agent": "writer",
+      "name": "Writer",
+      "category": "narrative",
+      "purpose": "Writer of player-facing text — dialogue, lore entries, item and ability descriptions, environmental text.",
+      "skills": [],
+      "source": "templates/writer",
+      "package": "dist/writer.tar.gz"
+    }
+  ]
+}

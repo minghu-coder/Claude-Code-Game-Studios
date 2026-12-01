@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Audio Director",
+  "avatar": {
+    "mascot": "F1"
+  },
+  "purpose": "Owns sonic identity — music direction, sound palette, audio implementation strategy, mix balance.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/audio-director.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

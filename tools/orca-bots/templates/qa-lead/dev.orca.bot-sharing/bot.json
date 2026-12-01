@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "name": "QA Lead",
+  "avatar": {
+    "mascot": "H1"
+  },
+  "purpose": "Test strategy and process — test plan creation, bug severity assessment, regression planning, release quality gates, readiness evaluation.",
+  "agentHint": "claude",
+  "skills": [
+    {
+      "name": "bug-report"
+    },
+    {
+      "name": "release-checklist"
+    }
+  ],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/qa-lead.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites. Its bundled skills also assume that repository's .claude/docs and hooks."
+}

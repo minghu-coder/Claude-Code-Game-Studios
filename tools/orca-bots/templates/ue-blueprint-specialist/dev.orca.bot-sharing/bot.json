@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "UE Blueprint Specialist",
+  "avatar": {
+    "mascot": "P3"
+  },
+  "purpose": "Blueprint architecture and Blueprint/C++ boundary — optimization, maintainable graphs. Prevents Blueprint spaghetti, enforces clean BP patterns.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/ue-blueprint-specialist.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

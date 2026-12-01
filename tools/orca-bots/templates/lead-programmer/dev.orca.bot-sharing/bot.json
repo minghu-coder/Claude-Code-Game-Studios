@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "name": "Lead Programmer",
+  "avatar": {
+    "mascot": "R3"
+  },
+  "purpose": "Lead programmer — code-level architecture, coding standards, code review, API design, refactoring strategy, assigning work to specialist programmers.",
+  "agentHint": "claude",
+  "skills": [
+    {
+      "name": "tech-debt"
+    }
+  ],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/lead-programmer.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites. Its bundled skills also assume that repository's .claude/docs and hooks."
+}

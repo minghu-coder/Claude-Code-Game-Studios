@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Performance Analyst",
+  "avatar": {
+    "mascot": "E1"
+  },
+  "purpose": "Performance analyst — profiling, bottlenecks, memory analysis, frame time investigation, recommends optimizations, tracks metrics over time.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/performance-analyst.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

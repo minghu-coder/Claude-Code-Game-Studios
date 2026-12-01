@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Prototyper",
+  "avatar": {
+    "mascot": "G1"
+  },
+  "purpose": "Throwaway builds — concept prototypes after brainstorm to test an idea is fun before GDDs; vertical slices pre-production. Speed over standards.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/prototyper.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

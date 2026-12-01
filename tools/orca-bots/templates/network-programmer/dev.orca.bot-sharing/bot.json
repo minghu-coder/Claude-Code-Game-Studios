@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Network Programmer",
+  "avatar": {
+    "mascot": "D1"
+  },
+  "purpose": "Multiplayer networking — state replication, lag compensation, matchmaking, network protocol, netcode and bandwidth optimization.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/network-programmer.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

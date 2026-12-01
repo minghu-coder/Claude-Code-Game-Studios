@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "QA Tester",
+  "avatar": {
+    "mascot": "H2"
+  },
+  "purpose": "Writes test cases, bug reports, and checklists — test case generation, regression checklist creation, execution documentation.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/qa-tester.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

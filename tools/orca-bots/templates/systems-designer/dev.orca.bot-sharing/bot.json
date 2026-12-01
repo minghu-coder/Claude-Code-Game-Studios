@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Systems Designer",
+  "avatar": {
+    "mascot": "L2"
+  },
+  "purpose": "Detailed subsystem mechanics — combat formulas, progression curves, crafting recipes, status effect interactions, mathematical modeling of a mechanic.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/systems-designer.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

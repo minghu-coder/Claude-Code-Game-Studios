@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Analytics Engineer",
+  "avatar": {
+    "mascot": "D1"
+  },
+  "purpose": "Telemetry and analytics — event tracking, player behavior, A/B test frameworks, dashboard specification, data pipelines.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/analytics-engineer.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

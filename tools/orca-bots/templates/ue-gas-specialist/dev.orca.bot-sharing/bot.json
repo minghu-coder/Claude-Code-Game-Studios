@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "UE Gameplay Ability System Specialist",
+  "avatar": {
+    "mascot": "Q1"
+  },
+  "purpose": "Gameplay Ability System — abilities, gameplay effects, attribute sets, tags, ability tasks, prediction. Prevents common GAS anti-patterns.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/ue-gas-specialist.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}

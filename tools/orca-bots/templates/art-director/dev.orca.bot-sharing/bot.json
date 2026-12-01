@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "Art Director",
+  "avatar": {
+    "mascot": "E1"
+  },
+  "purpose": "Owns visual identity — style guides, art bible, asset standards, color palettes, UI visual direction.",
+  "agentHint": "claude",
+  "skills": [],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Extracted from .claude/agents/art-director.md in Claude Code Game Studios. The bot expects the CCGS repository as its workspace for the paths it cites."
+}
